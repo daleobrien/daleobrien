@@ -1,5 +1,3 @@
-### G'day, I'm Dale 👋
-
 I build things in mostly Rust these days.
 
 - 🌀 **[maze.do.id.au](https://maze.do.id.au)**: mazes on squares, hexagons and beyond
